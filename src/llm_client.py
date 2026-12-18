@@ -62,8 +62,8 @@ class UnifiedLLMClient:
         hf_model: str = HF_LLM_MODEL,
         groq_model: str = GROQ_LLM_MODEL,
         gemini_model: str = GEMINI_LLM_MODEL,
-        timeout_sec: int = 30,
-        max_retries: int = 2,
+        timeout_sec: int = 60,
+        max_retries: int = 3,
     ) -> None:
         self.hf_token = hf_token
         self.groq_api_key = groq_api_key
@@ -74,9 +74,10 @@ class UnifiedLLMClient:
         self.timeout_sec = timeout_sec
         self.max_retries = max_retries
         self.last_provider_used: str = "none"
+        self._disabled_providers: set[str] = set()
 
         self._hf_client = (
-            InferenceClient(token=self.hf_token, timeout=self.timeout_sec)
+            InferenceClient(api_key=self.hf_token, timeout=self.timeout_sec)
             if self.hf_token
             else None
         )
@@ -134,10 +135,11 @@ class UnifiedLLMClient:
             raise RuntimeError("GEMINI_API_KEY tidak dikonfigurasi.")
         url = (
             f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{self.gemini_model}:generateContent?key={self.gemini_api_key}"
+            f"{self.gemini_model}:generateContent"
         )
         resp = requests.post(
             url,
+            params={"key": self.gemini_api_key},
             headers={"Content-Type": "application/json"},
             json={
                 "system_instruction": {"parts": [{"text": system_prompt}]},
@@ -149,7 +151,8 @@ class UnifiedLLMClient:
             },
             timeout=self.timeout_sec,
         )
-        resp.raise_for_status()
+        if not resp.ok:
+            raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:200]}")
         data = resp.json()
         return data["candidates"][0]["content"]["parts"][0]["text"]
 
@@ -176,6 +179,8 @@ class UnifiedLLMClient:
 
         errors: list[str] = []
         for provider_name, fn in chain:
+            if provider_name in self._disabled_providers:
+                continue
             for attempt in range(self.max_retries + 1):
                 try:
                     raw = fn(system_prompt, user_prompt, temperature)
@@ -183,8 +188,26 @@ class UnifiedLLMClient:
                     self.last_provider_used = provider_name
                     return parsed
                 except Exception as exc:  # noqa: BLE001
-                    errors.append(f"{provider_name} (attempt {attempt + 1}): {exc}")
+                    err_str = str(exc)
+                    errors.append(f"{provider_name} (attempt {attempt + 1}): {err_str}")
+                    # Fast-fail non-retryable provider errors (credit limit / unsupported model)
+                    lower = err_str.lower()
+                    if any(
+                        token in lower
+                        for token in (
+                            "pre-paid credits",
+                            "model_not_supported",
+                            "is not supported by any provider",
+                            "http 402",
+                            "http 404",
+                        )
+                    ):
+                        self._disabled_providers.add(provider_name)
+                        break
                     if attempt < self.max_retries:
-                        time.sleep(1.0 * (attempt + 1))
+                        if "http 429" in lower or "quota" in lower or "rate limit" in lower:
+                            time.sleep(20.0 * (attempt + 1))
+                        else:
+                            time.sleep(1.5 * (attempt + 1))
 
         raise LLMClientError("Semua provider LLM gagal:\n" + "\n".join(errors))
