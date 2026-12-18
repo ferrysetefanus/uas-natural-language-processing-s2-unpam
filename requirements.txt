@@ -1,0 +1,27 @@
+# Core NLP & Hugging Face
+sentence-transformers>=3.0.0
+huggingface_hub>=0.26.0
+transformers>=4.44.0
+torch>=2.2.0
+
+# Baseline & Data Processing
+rapidfuzz>=3.9.0
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+
+# Evaluation & Visualization
+scikit-learn>=1.5.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# UI & App
+gradio>=4.44.0
+
+# Utilities & API
+python-dotenv>=1.0.1
+requests>=2.32.0
+
+# Notebook support
+jupyter>=1.1.0
+ipykernel>=6.29.0
