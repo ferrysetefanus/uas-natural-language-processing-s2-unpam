@@ -1,0 +1,181 @@
+sku_id,brand,category,product_name,variant,size,uom,full_name
+SKU-0001,Indomie,Mi Instan,Mi Goreng,Original,85g,Pcs,Indomie Mi Goreng Original 85g Pcs
+SKU-0002,Indomie,Mi Instan,Mi Goreng,Original,85g,Pack (Isi 5),Indomie Mi Goreng Original 85g Pack (Isi 5)
+SKU-0003,Indomie,Mi Instan,Mi Goreng,Original,85g,Karton (Isi 40),Indomie Mi Goreng Original 85g Karton (Isi 40)
+SKU-0004,Indomie,Mi Instan,Mi Goreng,Jumbo,129g,Pcs,Indomie Mi Goreng Jumbo 129g Pcs
+SKU-0005,Indomie,Mi Instan,Mi Goreng,Jumbo,129g,Karton (Isi 24),Indomie Mi Goreng Jumbo 129g Karton (Isi 24)
+SKU-0006,Indomie,Mi Instan,Mi Goreng,Rendang,91g,Pcs,Indomie Mi Goreng Rendang 91g Pcs
+SKU-0007,Indomie,Mi Instan,Mi Goreng,Rendang,91g,Karton (Isi 40),Indomie Mi Goreng Rendang 91g Karton (Isi 40)
+SKU-0008,Indomie,Mi Instan,Mi Goreng,Aceh,90g,Pcs,Indomie Mi Goreng Aceh 90g Pcs
+SKU-0009,Indomie,Mi Instan,Mi Goreng,Pedas,79g,Pcs,Indomie Mi Goreng Pedas 79g Pcs
+SKU-0010,Indomie,Mi Instan,Mi Kuah,Soto Mie,70g,Pcs,Indomie Mi Kuah Soto Mie 70g Pcs
+SKU-0011,Indomie,Mi Instan,Mi Kuah,Soto Mie,70g,Pack (Isi 5),Indomie Mi Kuah Soto Mie 70g Pack (Isi 5)
+SKU-0012,Indomie,Mi Instan,Mi Kuah,Soto Mie,70g,Karton (Isi 40),Indomie Mi Kuah Soto Mie 70g Karton (Isi 40)
+SKU-0013,Indomie,Mi Instan,Mi Kuah,Ayam Bawang,69g,Pcs,Indomie Mi Kuah Ayam Bawang 69g Pcs
+SKU-0014,Indomie,Mi Instan,Mi Kuah,Ayam Bawang,69g,Karton (Isi 40),Indomie Mi Kuah Ayam Bawang 69g Karton (Isi 40)
+SKU-0015,Indomie,Mi Instan,Mi Kuah,Kari Ayam,72g,Pcs,Indomie Mi Kuah Kari Ayam 72g Pcs
+SKU-0016,Mie Sedaap,Mi Instan,Mi Goreng,Original,90g,Pcs,Mie Sedaap Mi Goreng Original 90g Pcs
+SKU-0017,Mie Sedaap,Mi Instan,Mi Goreng,Original,90g,Pack (Isi 5),Mie Sedaap Mi Goreng Original 90g Pack (Isi 5)
+SKU-0018,Mie Sedaap,Mi Instan,Mi Goreng,Original,90g,Karton (Isi 40),Mie Sedaap Mi Goreng Original 90g Karton (Isi 40)
+SKU-0019,Mie Sedaap,Mi Instan,Mi Goreng,Korean Spicy Chicken,87g,Pcs,Mie Sedaap Mi Goreng Korean Spicy Chicken 87g Pcs
+SKU-0020,Mie Sedaap,Mi Instan,Mi Kuah,Soto,75g,Pcs,Mie Sedaap Mi Kuah Soto 75g Pcs
+SKU-0021,Mie Sedaap,Mi Instan,Mi Kuah,Soto,75g,Karton (Isi 40),Mie Sedaap Mi Kuah Soto 75g Karton (Isi 40)
+SKU-0022,Mie Sedaap,Mi Instan,Mi Kuah,Ayam Bawang,70g,Pcs,Mie Sedaap Mi Kuah Ayam Bawang 70g Pcs
+SKU-0023,Pop Mie,Mi Instan,Mi Cup,Ayam,75g,Pcs,Pop Mie Mi Cup Ayam 75g Pcs
+SKU-0024,Pop Mie,Mi Instan,Mi Cup,Ayam,75g,Karton (Isi 24),Pop Mie Mi Cup Ayam 75g Karton (Isi 24)
+SKU-0025,Pop Mie,Mi Instan,Mi Cup,Baso,75g,Pcs,Pop Mie Mi Cup Baso 75g Pcs
+SKU-0026,Pop Mie,Mi Instan,Mi Cup,Pedas Dower,75g,Pcs,Pop Mie Mi Cup Pedas Dower 75g Pcs
+SKU-0027,Teh Botol Sosro,Minuman RTD,Teh Melati,Original,250ml,Pcs,Teh Botol Sosro Teh Melati Original 250ml Pcs
+SKU-0028,Teh Botol Sosro,Minuman RTD,Teh Melati,Original,250ml,Karton (Isi 24),Teh Botol Sosro Teh Melati Original 250ml Karton (Isi 24)
+SKU-0029,Teh Botol Sosro,Minuman RTD,Teh Melati,Original,350ml,Pcs,Teh Botol Sosro Teh Melati Original 350ml Pcs
+SKU-0030,Teh Botol Sosro,Minuman RTD,Teh Melati,Original,450ml,Pcs,Teh Botol Sosro Teh Melati Original 450ml Pcs
+SKU-0031,Teh Botol Sosro,Minuman RTD,Teh Melati,Original,450ml,Karton (Isi 12),Teh Botol Sosro Teh Melati Original 450ml Karton (Isi 12)
+SKU-0032,Teh Botol Sosro,Minuman RTD,Teh Melati,Original,1L,Pcs,Teh Botol Sosro Teh Melati Original 1L Pcs
+SKU-0033,Teh Botol Sosro,Minuman RTD,Teh Melati,Less Sugar,350ml,Pcs,Teh Botol Sosro Teh Melati Less Sugar 350ml Pcs
+SKU-0034,Teh Botol Sosro,Minuman RTD,Teh Melati,Tawar,350ml,Pcs,Teh Botol Sosro Teh Melati Tawar 350ml Pcs
+SKU-0035,Teh Pucuk Harum,Minuman RTD,Teh Melati,Original,350ml,Pcs,Teh Pucuk Harum Teh Melati Original 350ml Pcs
+SKU-0036,Teh Pucuk Harum,Minuman RTD,Teh Melati,Original,350ml,Karton (Isi 24),Teh Pucuk Harum Teh Melati Original 350ml Karton (Isi 24)
+SKU-0037,Teh Pucuk Harum,Minuman RTD,Teh Melati,Original,500ml,Pcs,Teh Pucuk Harum Teh Melati Original 500ml Pcs
+SKU-0038,Teh Pucuk Harum,Minuman RTD,Teh Melati,Original,1.3L,Pcs,Teh Pucuk Harum Teh Melati Original 1.3L Pcs
+SKU-0039,Teh Pucuk Harum,Minuman RTD,Teh Melati,Less Sugar,350ml,Pcs,Teh Pucuk Harum Teh Melati Less Sugar 350ml Pcs
+SKU-0040,Aqua,Minuman RTD,Air Mineral,Original,330ml,Pcs,Aqua Air Mineral Original 330ml Pcs
+SKU-0041,Aqua,Minuman RTD,Air Mineral,Original,600ml,Pcs,Aqua Air Mineral Original 600ml Pcs
+SKU-0042,Aqua,Minuman RTD,Air Mineral,Original,600ml,Karton (Isi 24),Aqua Air Mineral Original 600ml Karton (Isi 24)
+SKU-0043,Aqua,Minuman RTD,Air Mineral,Original,1500ml,Pcs,Aqua Air Mineral Original 1500ml Pcs
+SKU-0044,Aqua,Minuman RTD,Air Mineral,Original,1500ml,Karton (Isi 12),Aqua Air Mineral Original 1500ml Karton (Isi 12)
+SKU-0045,Le Minerale,Minuman RTD,Air Mineral,Original,330ml,Pcs,Le Minerale Air Mineral Original 330ml Pcs
+SKU-0046,Le Minerale,Minuman RTD,Air Mineral,Original,600ml,Pcs,Le Minerale Air Mineral Original 600ml Pcs
+SKU-0047,Le Minerale,Minuman RTD,Air Mineral,Original,600ml,Karton (Isi 24),Le Minerale Air Mineral Original 600ml Karton (Isi 24)
+SKU-0048,Le Minerale,Minuman RTD,Air Mineral,Original,1500ml,Pcs,Le Minerale Air Mineral Original 1500ml Pcs
+SKU-0049,Pocari Sweat,Minuman RTD,Minuman Isotonik,Original,350ml,Pcs,Pocari Sweat Minuman Isotonik Original 350ml Pcs
+SKU-0050,Pocari Sweat,Minuman RTD,Minuman Isotonik,Original,500ml,Pcs,Pocari Sweat Minuman Isotonik Original 500ml Pcs
+SKU-0051,Pocari Sweat,Minuman RTD,Minuman Isotonik,Original,500ml,Karton (Isi 24),Pocari Sweat Minuman Isotonik Original 500ml Karton (Isi 24)
+SKU-0052,Pocari Sweat,Minuman RTD,Minuman Isotonik,Original,900ml,Pcs,Pocari Sweat Minuman Isotonik Original 900ml Pcs
+SKU-0053,Pocari Sweat,Minuman RTD,Minuman Isotonik,Original,2L,Pcs,Pocari Sweat Minuman Isotonik Original 2L Pcs
+SKU-0054,Floridina,Minuman RTD,Minuman Jeruk,Orange,350ml,Pcs,Floridina Minuman Jeruk Orange 350ml Pcs
+SKU-0055,Floridina,Minuman RTD,Minuman Jeruk,Orange,350ml,Karton (Isi 12),Floridina Minuman Jeruk Orange 350ml Karton (Isi 12)
+SKU-0056,Floridina,Minuman RTD,Minuman Jeruk,Coco,350ml,Pcs,Floridina Minuman Jeruk Coco 350ml Pcs
+SKU-0057,Ultra Milk,Susu & Dairy,Susu UHT,Full Cream,200ml,Pcs,Ultra Milk Susu UHT Full Cream 200ml Pcs
+SKU-0058,Ultra Milk,Susu & Dairy,Susu UHT,Full Cream,250ml,Pcs,Ultra Milk Susu UHT Full Cream 250ml Pcs
+SKU-0059,Ultra Milk,Susu & Dairy,Susu UHT,Full Cream,250ml,Karton (Isi 24),Ultra Milk Susu UHT Full Cream 250ml Karton (Isi 24)
+SKU-0060,Ultra Milk,Susu & Dairy,Susu UHT,Full Cream,1000ml,Pcs,Ultra Milk Susu UHT Full Cream 1000ml Pcs
+SKU-0061,Ultra Milk,Susu & Dairy,Susu UHT,Full Cream,1000ml,Karton (Isi 12),Ultra Milk Susu UHT Full Cream 1000ml Karton (Isi 12)
+SKU-0062,Ultra Milk,Susu & Dairy,Susu UHT,Cokelat,200ml,Pcs,Ultra Milk Susu UHT Cokelat 200ml Pcs
+SKU-0063,Ultra Milk,Susu & Dairy,Susu UHT,Cokelat,250ml,Pcs,Ultra Milk Susu UHT Cokelat 250ml Pcs
+SKU-0064,Ultra Milk,Susu & Dairy,Susu UHT,Cokelat,250ml,Pack (Isi 6),Ultra Milk Susu UHT Cokelat 250ml Pack (Isi 6)
+SKU-0065,Ultra Milk,Susu & Dairy,Susu UHT,Cokelat,250ml,Karton (Isi 24),Ultra Milk Susu UHT Cokelat 250ml Karton (Isi 24)
+SKU-0066,Ultra Milk,Susu & Dairy,Susu UHT,Cokelat,1000ml,Pcs,Ultra Milk Susu UHT Cokelat 1000ml Pcs
+SKU-0067,Ultra Milk,Susu & Dairy,Susu UHT,Stroberi,250ml,Pcs,Ultra Milk Susu UHT Stroberi 250ml Pcs
+SKU-0068,Ultra Milk,Susu & Dairy,Susu UHT,Taro,250ml,Pcs,Ultra Milk Susu UHT Taro 250ml Pcs
+SKU-0069,Frisian Flag,Susu & Dairy,Susu UHT,Full Cream,225ml,Pcs,Frisian Flag Susu UHT Full Cream 225ml Pcs
+SKU-0070,Frisian Flag,Susu & Dairy,Susu UHT,Full Cream,946ml,Pcs,Frisian Flag Susu UHT Full Cream 946ml Pcs
+SKU-0071,Frisian Flag,Susu & Dairy,Susu UHT,Cokelat,225ml,Pcs,Frisian Flag Susu UHT Cokelat 225ml Pcs
+SKU-0072,Frisian Flag,Susu & Dairy,Susu UHT,Cokelat,946ml,Pcs,Frisian Flag Susu UHT Cokelat 946ml Pcs
+SKU-0073,Frisian Flag,Susu & Dairy,Kental Manis,Putih Kaleng,370g,Pcs,Frisian Flag Kental Manis Putih Kaleng 370g Pcs
+SKU-0074,Frisian Flag,Susu & Dairy,Kental Manis,Cokelat Kaleng,370g,Pcs,Frisian Flag Kental Manis Cokelat Kaleng 370g Pcs
+SKU-0075,Frisian Flag,Susu & Dairy,Kental Manis,Putih Pouch,545g,Pcs,Frisian Flag Kental Manis Putih Pouch 545g Pcs
+SKU-0076,Bear Brand,Susu & Dairy,Susu Steril,Original Kaleng,189ml,Pcs,Bear Brand Susu Steril Original Kaleng 189ml Pcs
+SKU-0077,Bear Brand,Susu & Dairy,Susu Steril,Original Kaleng,189ml,Karton (Isi 30),Bear Brand Susu Steril Original Kaleng 189ml Karton (Isi 30)
+SKU-0078,Dancow,Susu & Dairy,Susu Bubuk,Fortigro Full Cream,400g,Pcs,Dancow Susu Bubuk Fortigro Full Cream 400g Pcs
+SKU-0079,Dancow,Susu & Dairy,Susu Bubuk,Fortigro Full Cream,800g,Pcs,Dancow Susu Bubuk Fortigro Full Cream 800g Pcs
+SKU-0080,Dancow,Susu & Dairy,Susu Bubuk,Fortigro Cokelat,400g,Pcs,Dancow Susu Bubuk Fortigro Cokelat 400g Pcs
+SKU-0081,Oreo,Biskuit & Wafer,Biskuit Sandwich,Vanilla,66.5g,Pcs,Oreo Biskuit Sandwich Vanilla 66.5g Pcs
+SKU-0082,Oreo,Biskuit & Wafer,Biskuit Sandwich,Vanilla,119.6g,Pcs,Oreo Biskuit Sandwich Vanilla 119.6g Pcs
+SKU-0083,Oreo,Biskuit & Wafer,Biskuit Sandwich,Vanilla,133g,Pcs,Oreo Biskuit Sandwich Vanilla 133g Pcs
+SKU-0084,Oreo,Biskuit & Wafer,Biskuit Sandwich,Cokelat,119.6g,Pcs,Oreo Biskuit Sandwich Cokelat 119.6g Pcs
+SKU-0085,Oreo,Biskuit & Wafer,Biskuit Sandwich,Cokelat,133g,Pcs,Oreo Biskuit Sandwich Cokelat 133g Pcs
+SKU-0086,Oreo,Biskuit & Wafer,Biskuit Sandwich,Stroberi,119.6g,Pcs,Oreo Biskuit Sandwich Stroberi 119.6g Pcs
+SKU-0087,Roma,Biskuit & Wafer,Biskuit Kelapa,Original,300g,Pcs,Roma Biskuit Kelapa Original 300g Pcs
+SKU-0088,Roma,Biskuit & Wafer,Biskuit Kelapa,Original,300g,Karton (Isi 12),Roma Biskuit Kelapa Original 300g Karton (Isi 12)
+SKU-0089,Roma,Biskuit & Wafer,Malkist,Crackers,105g,Pcs,Roma Malkist Crackers 105g Pcs
+SKU-0090,Roma,Biskuit & Wafer,Malkist,Abon,105g,Pcs,Roma Malkist Abon 105g Pcs
+SKU-0091,Roma,Biskuit & Wafer,Malkist,Keju Manis,115g,Pcs,Roma Malkist Keju Manis 115g Pcs
+SKU-0092,Roma,Biskuit & Wafer,Sari Gandum,Peanut Butter,115g,Pcs,Roma Sari Gandum Peanut Butter 115g Pcs
+SKU-0093,Roma,Biskuit & Wafer,Sari Gandum,Cokelat,115g,Pcs,Roma Sari Gandum Cokelat 115g Pcs
+SKU-0094,Beng-Beng,Biskuit & Wafer,Wafer Cokelat,Regular,25g,Pcs,Beng-Beng Wafer Cokelat Regular 25g Pcs
+SKU-0095,Beng-Beng,Biskuit & Wafer,Wafer Cokelat,Regular,25g,Box (Isi 17),Beng-Beng Wafer Cokelat Regular 25g Box (Isi 17)
+SKU-0096,Beng-Beng,Biskuit & Wafer,Wafer Cokelat,Maxx,32g,Pcs,Beng-Beng Wafer Cokelat Maxx 32g Pcs
+SKU-0097,Beng-Beng,Biskuit & Wafer,Wafer Cokelat,Share It,95g,Pack (Isi 10),Beng-Beng Wafer Cokelat Share It 95g Pack (Isi 10)
+SKU-0098,Tango,Biskuit & Wafer,Wafer,Cokelat,110g,Pcs,Tango Wafer Cokelat 110g Pcs
+SKU-0099,Tango,Biskuit & Wafer,Wafer,Cokelat,176g,Pcs,Tango Wafer Cokelat 176g Pcs
+SKU-0100,Tango,Biskuit & Wafer,Wafer,Vanilla,110g,Pcs,Tango Wafer Vanilla 110g Pcs
+SKU-0101,Tango,Biskuit & Wafer,Wafer,Vanilla,176g,Pcs,Tango Wafer Vanilla 176g Pcs
+SKU-0102,Nabati,Biskuit & Wafer,Richeese Wafer,Keju,50g,Pcs,Nabati Richeese Wafer Keju 50g Pcs
+SKU-0103,Nabati,Biskuit & Wafer,Richeese Wafer,Keju,122g,Pcs,Nabati Richeese Wafer Keju 122g Pcs
+SKU-0104,Nabati,Biskuit & Wafer,Richoco Wafer,Cokelat,122g,Pcs,Nabati Richoco Wafer Cokelat 122g Pcs
+SKU-0105,Chitato,Snack,Keripik Kentang,Sapi Panggang,68g,Pcs,Chitato Keripik Kentang Sapi Panggang 68g Pcs
+SKU-0106,Chitato,Snack,Keripik Kentang,Sapi Panggang,168g,Pcs,Chitato Keripik Kentang Sapi Panggang 168g Pcs
+SKU-0107,Chitato,Snack,Keripik Kentang,Sapi Panggang,68g,Karton (Isi 30),Chitato Keripik Kentang Sapi Panggang 68g Karton (Isi 30)
+SKU-0108,Chitato,Snack,Keripik Kentang,Keju Supreme,68g,Pcs,Chitato Keripik Kentang Keju Supreme 68g Pcs
+SKU-0109,Chitato,Snack,Keripik Kentang,Ayam Barbeque,68g,Pcs,Chitato Keripik Kentang Ayam Barbeque 68g Pcs
+SKU-0110,Chitato,Snack,Keripik Kentang,Mi Goreng,68g,Pcs,Chitato Keripik Kentang Mi Goreng 68g Pcs
+SKU-0111,Chitato Lite,Snack,Keripik Kentang,Nori Seaweed,68g,Pcs,Chitato Lite Keripik Kentang Nori Seaweed 68g Pcs
+SKU-0112,Chitato Lite,Snack,Keripik Kentang,Nori Seaweed,120g,Pcs,Chitato Lite Keripik Kentang Nori Seaweed 120g Pcs
+SKU-0113,Qtela,Snack,Keripik Singkong,Original,60g,Pcs,Qtela Keripik Singkong Original 60g Pcs
+SKU-0114,Qtela,Snack,Keripik Singkong,Original,180g,Pcs,Qtela Keripik Singkong Original 180g Pcs
+SKU-0115,Qtela,Snack,Keripik Singkong,Barbeque,60g,Pcs,Qtela Keripik Singkong Barbeque 60g Pcs
+SKU-0116,Qtela,Snack,Keripik Singkong,Barbeque,180g,Pcs,Qtela Keripik Singkong Barbeque 180g Pcs
+SKU-0117,Qtela,Snack,Keripik Singkong,Balado,180g,Pcs,Qtela Keripik Singkong Balado 180g Pcs
+SKU-0118,Qtela,Snack,Keripik Tempe,Original,55g,Pcs,Qtela Keripik Tempe Original 55g Pcs
+SKU-0119,Taro,Snack,Snack Net,Seaweed,32g,Pcs,Taro Snack Net Seaweed 32g Pcs
+SKU-0120,Taro,Snack,Snack Net,Seaweed,65g,Pcs,Taro Snack Net Seaweed 65g Pcs
+SKU-0121,Taro,Snack,Snack Net,Potato Barbeque,65g,Pcs,Taro Snack Net Potato Barbeque 65g Pcs
+SKU-0122,Garuda,Snack,Kacang Kulit,Original,180g,Pcs,Garuda Kacang Kulit Original 180g Pcs
+SKU-0123,Garuda,Snack,Kacang Kulit,Original,375g,Pcs,Garuda Kacang Kulit Original 375g Pcs
+SKU-0124,Garuda,Snack,Kacang Atom,Original,130g,Pcs,Garuda Kacang Atom Original 130g Pcs
+SKU-0125,Kapal Api,Kopi & Teh,Kopi Bubuk,Special,65g,Pcs,Kapal Api Kopi Bubuk Special 65g Pcs
+SKU-0126,Kapal Api,Kopi & Teh,Kopi Bubuk,Special,165g,Pcs,Kapal Api Kopi Bubuk Special 165g Pcs
+SKU-0127,Kapal Api,Kopi & Teh,Kopi Bubuk,Special,380g,Pcs,Kapal Api Kopi Bubuk Special 380g Pcs
+SKU-0128,Kapal Api,Kopi & Teh,Kopi Bubuk,Special Mix,24g,Pack (Isi 10),Kapal Api Kopi Bubuk Special Mix 24g Pack (Isi 10)
+SKU-0129,Kapal Api,Kopi & Teh,Kopi Bubuk,Special Mix,24g,Karton (Isi 120),Kapal Api Kopi Bubuk Special Mix 24g Karton (Isi 120)
+SKU-0130,Good Day,Kopi & Teh,Kopi Instan,Mocacinno,20g,Pack (Isi 10),Good Day Kopi Instan Mocacinno 20g Pack (Isi 10)
+SKU-0131,Good Day,Kopi & Teh,Kopi Instan,Cappuccino,25g,Pack (Isi 10),Good Day Kopi Instan Cappuccino 25g Pack (Isi 10)
+SKU-0132,Good Day,Kopi & Teh,Kopi Instan,Vanilla Latte,20g,Pack (Isi 10),Good Day Kopi Instan Vanilla Latte 20g Pack (Isi 10)
+SKU-0133,Luwak,Kopi & Teh,White Koffie,Original,20g,Pack (Isi 10),Luwak White Koffie Original 20g Pack (Isi 10)
+SKU-0134,Luwak,Kopi & Teh,White Koffie,Less Sugar,20g,Pack (Isi 10),Luwak White Koffie Less Sugar 20g Pack (Isi 10)
+SKU-0135,Nescafe,Kopi & Teh,Kopi Instan,Classic Jar,100g,Pcs,Nescafe Kopi Instan Classic Jar 100g Pcs
+SKU-0136,Nescafe,Kopi & Teh,Kopi Instan,Classic Refill,100g,Pcs,Nescafe Kopi Instan Classic Refill 100g Pcs
+SKU-0137,Nescafe,Kopi & Teh,Kopi RTD,Original Kaleng,220ml,Pcs,Nescafe Kopi RTD Original Kaleng 220ml Pcs
+SKU-0138,Nescafe,Kopi & Teh,Kopi RTD,Latte Kaleng,220ml,Pcs,Nescafe Kopi RTD Latte Kaleng 220ml Pcs
+SKU-0139,Nescafe,Kopi & Teh,Kopi RTD,Caramel Macchiato Kaleng,220ml,Pcs,Nescafe Kopi RTD Caramel Macchiato Kaleng 220ml Pcs
+SKU-0140,SariWangi,Kopi & Teh,Teh Celup,Asli,25 Kantong,Box,SariWangi Teh Celup Asli 25 Kantong Box
+SKU-0141,SariWangi,Kopi & Teh,Teh Celup,Asli,50 Kantong,Box,SariWangi Teh Celup Asli 50 Kantong Box
+SKU-0142,SariWangi,Kopi & Teh,Teh Celup,Melati,25 Kantong,Box,SariWangi Teh Celup Melati 25 Kantong Box
+SKU-0143,Sosro,Kopi & Teh,Teh Celup,Black Tea,30 Kantong,Box,Sosro Teh Celup Black Tea 30 Kantong Box
+SKU-0144,Tong Tji,Kopi & Teh,Teh Celup,Jasmine,25 Kantong,Box,Tong Tji Teh Celup Jasmine 25 Kantong Box
+SKU-0145,Bimoli,Minyak & Bahan Pokok,Minyak Goreng,Klasik Pouch,1L,Pcs,Bimoli Minyak Goreng Klasik Pouch 1L Pcs
+SKU-0146,Bimoli,Minyak & Bahan Pokok,Minyak Goreng,Klasik Pouch,2L,Pcs,Bimoli Minyak Goreng Klasik Pouch 2L Pcs
+SKU-0147,Bimoli,Minyak & Bahan Pokok,Minyak Goreng,Klasik Pouch,2L,Karton (Isi 6),Bimoli Minyak Goreng Klasik Pouch 2L Karton (Isi 6)
+SKU-0148,Bimoli,Minyak & Bahan Pokok,Minyak Goreng,Spesial Pouch,2L,Pcs,Bimoli Minyak Goreng Spesial Pouch 2L Pcs
+SKU-0149,Tropical,Minyak & Bahan Pokok,Minyak Goreng,Botol,1L,Pcs,Tropical Minyak Goreng Botol 1L Pcs
+SKU-0150,Tropical,Minyak & Bahan Pokok,Minyak Goreng,Botol,2L,Pcs,Tropical Minyak Goreng Botol 2L Pcs
+SKU-0151,Tropical,Minyak & Bahan Pokok,Minyak Goreng,Pouch,2L,Pcs,Tropical Minyak Goreng Pouch 2L Pcs
+SKU-0152,SunCo,Minyak & Bahan Pokok,Minyak Goreng,Pouch,1L,Pcs,SunCo Minyak Goreng Pouch 1L Pcs
+SKU-0153,SunCo,Minyak & Bahan Pokok,Minyak Goreng,Pouch,2L,Pcs,SunCo Minyak Goreng Pouch 2L Pcs
+SKU-0154,Gulaku,Minyak & Bahan Pokok,Gula Pasir,Putih Premium,1kg,Pcs,Gulaku Gula Pasir Putih Premium 1kg Pcs
+SKU-0155,Gulaku,Minyak & Bahan Pokok,Gula Pasir,Tebu Kuning,1kg,Pcs,Gulaku Gula Pasir Tebu Kuning 1kg Pcs
+SKU-0156,Gulaku,Minyak & Bahan Pokok,Gula Pasir,Putih Premium,500g,Pcs,Gulaku Gula Pasir Putih Premium 500g Pcs
+SKU-0157,Segitiga Biru,Minyak & Bahan Pokok,Tepung Terigu,Serbaguna,500g,Pcs,Segitiga Biru Tepung Terigu Serbaguna 500g Pcs
+SKU-0158,Segitiga Biru,Minyak & Bahan Pokok,Tepung Terigu,Serbaguna,1kg,Pcs,Segitiga Biru Tepung Terigu Serbaguna 1kg Pcs
+SKU-0159,Segitiga Biru,Minyak & Bahan Pokok,Tepung Terigu,Serbaguna,1kg,Karton (Isi 12),Segitiga Biru Tepung Terigu Serbaguna 1kg Karton (Isi 12)
+SKU-0160,Cakra Kembar,Minyak & Bahan Pokok,Tepung Terigu,Protein Tinggi,1kg,Pcs,Cakra Kembar Tepung Terigu Protein Tinggi 1kg Pcs
+SKU-0161,Blue Band,Minyak & Bahan Pokok,Margarin,Serbaguna Sachet,200g,Pcs,Blue Band Margarin Serbaguna Sachet 200g Pcs
+SKU-0162,Blue Band,Minyak & Bahan Pokok,Margarin,Cake & Cookie Sachet,200g,Pcs,Blue Band Margarin Cake & Cookie Sachet 200g Pcs
+SKU-0163,Bango,Saus & Bumbu,Kecap Manis,Refill Pouch,210ml,Pcs,Bango Kecap Manis Refill Pouch 210ml Pcs
+SKU-0164,Bango,Saus & Bumbu,Kecap Manis,Refill Pouch,520ml,Pcs,Bango Kecap Manis Refill Pouch 520ml Pcs
+SKU-0165,Bango,Saus & Bumbu,Kecap Manis,Refill Pouch,520ml,Karton (Isi 12),Bango Kecap Manis Refill Pouch 520ml Karton (Isi 12)
+SKU-0166,Bango,Saus & Bumbu,Kecap Manis,Refill Pouch,735ml,Pcs,Bango Kecap Manis Refill Pouch 735ml Pcs
+SKU-0167,Bango,Saus & Bumbu,Kecap Manis,Botol,275ml,Pcs,Bango Kecap Manis Botol 275ml Pcs
+SKU-0168,Bango,Saus & Bumbu,Kecap Manis,Light Pouch,520ml,Pcs,Bango Kecap Manis Light Pouch 520ml Pcs
+SKU-0169,ABC,Saus & Bumbu,Kecap Manis,Refill Pouch,520ml,Pcs,ABC Kecap Manis Refill Pouch 520ml Pcs
+SKU-0170,ABC,Saus & Bumbu,Saus Sambal,Asli Botol,135ml,Pcs,ABC Saus Sambal Asli Botol 135ml Pcs
+SKU-0171,ABC,Saus & Bumbu,Saus Sambal,Asli Botol,335ml,Pcs,ABC Saus Sambal Asli Botol 335ml Pcs
+SKU-0172,ABC,Saus & Bumbu,Saus Sambal,Extra Pedas Botol,135ml,Pcs,ABC Saus Sambal Extra Pedas Botol 135ml Pcs
+SKU-0173,ABC,Saus & Bumbu,Saus Sambal,Extra Pedas Botol,335ml,Pcs,ABC Saus Sambal Extra Pedas Botol 335ml Pcs
+SKU-0174,ABC,Saus & Bumbu,Saus Tomat,Botol,335ml,Pcs,ABC Saus Tomat Botol 335ml Pcs
+SKU-0175,Royco,Saus & Bumbu,Kaldu Bubuk,Rasa Ayam,100g,Pcs,Royco Kaldu Bubuk Rasa Ayam 100g Pcs
+SKU-0176,Royco,Saus & Bumbu,Kaldu Bubuk,Rasa Ayam,230g,Pcs,Royco Kaldu Bubuk Rasa Ayam 230g Pcs
+SKU-0177,Royco,Saus & Bumbu,Kaldu Bubuk,Rasa Sapi,100g,Pcs,Royco Kaldu Bubuk Rasa Sapi 100g Pcs
+SKU-0178,Royco,Saus & Bumbu,Kaldu Bubuk,Rasa Sapi,230g,Pcs,Royco Kaldu Bubuk Rasa Sapi 230g Pcs
+SKU-0179,Masako,Saus & Bumbu,Kaldu Bubuk,Rasa Ayam,100g,Pcs,Masako Kaldu Bubuk Rasa Ayam 100g Pcs
+SKU-0180,Masako,Saus & Bumbu,Kaldu Bubuk,Rasa Sapi,100g,Pcs,Masako Kaldu Bubuk Rasa Sapi 100g Pcs

@@ -1,0 +1,101 @@
+case_id,dirty_sku_name,ground_truth_sku_id,category,notes
+EVAL-001,INDMIE GRG ORI 85GR,SKU-0001,typo_abbreviation,Singkatan nama & gramasi
+EVAL-002,INDMIE STO MIE 70G,SKU-0010,typo_abbreviation,Singkatan soto mie
+EVAL-003,MIE SDP GRG ORI 90GR,SKU-0016,typo_abbreviation,Singkatan Mie Sedaap
+EVAL-004,TH BTL SSR ORI 350ML,SKU-0029,typo_abbreviation,Singkatan konsonan distributor
+EVAL-005,TH PCK HRM 350ML,SKU-0035,typo_abbreviation,Singkatan Teh Pucuk Harum
+EVAL-006,PCR SWT 500ML BTL,SKU-0050,typo_abbreviation,Singkatan Pocari Sweat
+EVAL-007,ULT MLK CKL 250ML,SKU-0063,typo_abbreviation,Singkatan Ultra Milk Cokelat
+EVAL-008,FF SKM PTH KLG 370G,SKU-0073,typo_abbreviation,Singkatan FF SKM
+EVAL-009,BR BRND 189ML KLG,SKU-0076,typo_abbreviation,Singkatan Bear Brand
+EVAL-010,RM BSK KLP 300GR,SKU-0087,typo_abbreviation,Singkatan Roma Biskuit Kelapa
+EVAL-011,BNGBNG REG 25G,SKU-0094,typo_abbreviation,Typo tanpa spasi Beng-Beng
+EVAL-012,TNG WFR CKL 110G,SKU-0098,typo_abbreviation,Singkatan Tango Wafer
+EVAL-013,CHTT SP PNGG 68GR,SKU-0105,typo_abbreviation,Singkatan Chitato Sapi Panggang
+EVAL-014,QTL SNGK BBQ 180G,SKU-0116,typo_abbreviation,Singkatan Qtela Barbeque
+EVAL-015,KPL API SPC 165GR,SKU-0126,typo_abbreviation,Singkatan Kapal Api
+EVAL-016,BML MNYK GRG KLSK 2L PCH,SKU-0146,typo_abbreviation,Singkatan Bimoli 2L
+EVAL-017,SGTGA BRU TRG 1KG,SKU-0158,typo_abbreviation,Typo Segitiga Biru
+EVAL-018,KCP BNG RFL 520ML,SKU-0164,typo_abbreviation,Singkatan Kecap Bango
+EVAL-019,ABC SMBL XTRA PDS 335ML,SKU-0173,typo_abbreviation,Singkatan ABC Extra Pedas
+EVAL-020,RYC KLD AYM 230GR,SKU-0176,typo_abbreviation,Singkatan Royco Ayam
+EVAL-021,Original Fried Noodle Indomie 85gr,SKU-0001,word_order_mixed_lang,Bahasa Inggris + urutan acak
+EVAL-022,91g Rendang Fried Noodle Indomie,SKU-0006,word_order_mixed_lang,Urutan acak bahasa Inggris
+EVAL-023,Chicken Onion Soup Noodle Indomie 69g,SKU-0013,word_order_mixed_lang,Terjemahan Ayam Bawang
+EVAL-024,450ml Jasmine Tea Sosro Original Bottle,SKU-0030,word_order_mixed_lang,Urutan ukuran di depan + EN
+EVAL-025,Less Sugar 350ml Teh Pucuk Harum,SKU-0039,word_order_mixed_lang,Varian di depan
+EVAL-026,Mineral Water 600ml Aqua,SKU-0041,word_order_mixed_lang,EN Mineral Water
+EVAL-027,Isotonic Drink 900ml Pocari Sweat,SKU-0052,word_order_mixed_lang,EN Isotonic Drink
+EVAL-028,250ml Chocolate UHT Milk Ultra,SKU-0063,word_order_mixed_lang,EN Chocolate Milk urutan terbalik
+EVAL-029,1000ml Full Cream Ultra Milk UHT,SKU-0060,word_order_mixed_lang,Ukuran di depan
+EVAL-030,Sweetened Condensed Milk Chocolate 370g Can Frisian Flag,SKU-0074,word_order_mixed_lang,EN Condensed Milk
+EVAL-031,133g Vanilla Sandwich Biscuit Oreo,SKU-0083,word_order_mixed_lang,Urutan terbalik + EN
+EVAL-032,Coconut Biscuit 300gr Roma,SKU-0087,word_order_mixed_lang,EN Coconut Biscuit
+EVAL-033,Cheese Wafer Richeese Nabati 122g,SKU-0103,word_order_mixed_lang,EN Cheese Wafer
+EVAL-034,Beef BBQ Potato Chips 68g Chitato,SKU-0105,word_order_mixed_lang,EN Potato Chips
+EVAL-035,Seaweed Potato Chips 120g Chitato Lite,SKU-0112,word_order_mixed_lang,EN + ukuran di depan
+EVAL-036,Classic Instant Coffee Jar 100gr Nescafe,SKU-0135,word_order_mixed_lang,EN Instant Coffee
+EVAL-037,Cooking Oil 2L Bottle Tropical,SKU-0150,word_order_mixed_lang,EN Cooking Oil Bottle
+EVAL-038,White Sugar Premium 1kg Gulaku,SKU-0154,word_order_mixed_lang,EN White Sugar
+EVAL-039,Sweet Soy Sauce 275ml Bottle Bango,SKU-0167,word_order_mixed_lang,EN Sweet Soy Sauce
+EVAL-040,Beef Seasoning Powder 100g Royco,SKU-0177,word_order_mixed_lang,EN Beef Seasoning
+EVAL-041,Indomie Goreng Jumbo 129g,SKU-0004,hard_negative_size_variant,Bedakan Jumbo 129g vs Ori 85g
+EVAL-042,Teh Botol Sosro Original 250ml Kotak,SKU-0027,hard_negative_size_variant,Bedakan 250ml vs 350ml/450ml/1L
+EVAL-043,Teh Botol Sosro Tawar 350ml,SKU-0034,hard_negative_size_variant,Bedakan Tawar vs Less Sugar vs Original
+EVAL-044,Teh Pucuk Harum 1.3 Liter,SKU-0038,hard_negative_size_variant,Bedakan 1.3L vs 350ml/500ml
+EVAL-045,Aqua Botol 1500ml Satuan,SKU-0043,hard_negative_size_variant,Bedakan 1500ml vs 600ml/330ml
+EVAL-046,Le Minerale 330ml Botol,SKU-0045,hard_negative_size_variant,Bedakan 330ml vs 600ml/1500ml
+EVAL-047,Pocari Sweat 2000ml / 2L,SKU-0053,hard_negative_size_variant,Bedakan 2L vs 900ml/500ml
+EVAL-048,Floridina Coco 350ml,SKU-0056,hard_negative_size_variant,Bedakan Coco vs Orange
+EVAL-049,Ultra Milk Full Cream 200ml,SKU-0057,hard_negative_size_variant,Bedakan 200ml vs 250ml
+EVAL-050,Dancow Fortigro Full Cream 800gr,SKU-0079,hard_negative_size_variant,Bedakan 800g vs 400g
+EVAL-051,Oreo Cokelat 119.6g,SKU-0084,hard_negative_size_variant,Bedakan 119.6g vs 133g & Cokelat vs Vanilla
+EVAL-052,Tango Wafer Vanilla 176g,SKU-0101,hard_negative_size_variant,Bedakan 176g vs 110g & Vanilla vs Cokelat
+EVAL-053,Chitato Sapi Panggang 168g,SKU-0106,hard_negative_size_variant,Bedakan 168g vs 68g
+EVAL-054,Qtela Singkong Original 60g,SKU-0113,hard_negative_size_variant,Bedakan 60g vs 180g & Singkong vs Tempe
+EVAL-055,Kapal Api Special 380g,SKU-0127,hard_negative_size_variant,Bedakan 380g vs 165g/65g
+EVAL-056,Nescafe Classic Refill 100g,SKU-0136,hard_negative_size_variant,Bedakan Refill vs Jar pada berat sama
+EVAL-057,SariWangi Teh Celup Asli Isi 50,SKU-0141,hard_negative_size_variant,Bedakan 50 Kantong vs 25 Kantong
+EVAL-058,Bimoli Spesial 2L Pouch,SKU-0148,hard_negative_size_variant,Bedakan Spesial vs Klasik pada 2L
+EVAL-059,Gulaku Tebu Kuning 1kg,SKU-0155,hard_negative_size_variant,Bedakan Tebu Kuning vs Putih Premium
+EVAL-060,Bango Kecap Manis Light 520ml Pouch,SKU-0168,hard_negative_size_variant,Bedakan Light vs Reguler pada 520ml
+EVAL-061,INDOMIE GORENG ORI 85G 1 DUS ISI 40,SKU-0003,uom_mismatch,Dus/Karton isi 40 vs Pcs
+EVAL-062,INDOMIE GRG ORI 85GR BANDED PACK 5 PCS,SKU-0002,uom_mismatch,Pack isi 5 vs Pcs
+EVAL-063,INDOMIE SOTO MIE 70G 1 KARTON (40 PCS),SKU-0012,uom_mismatch,Karton isi 40
+EVAL-064,MIE SEDAAP GORENG 90G 1 CRT 40 PCS,SKU-0018,uom_mismatch,CRT = Karton
+EVAL-065,POP MIE AYAM 75G 1 DUS (24 CUP),SKU-0024,uom_mismatch,Dus isi 24
+EVAL-066,TEH BOTOL SOSRO 450ML 1 KARTON ISI 12,SKU-0031,uom_mismatch,Karton isi 12
+EVAL-067,TEH PUCUK HARUM 350ML 1 DUS 24 BTL,SKU-0036,uom_mismatch,Dus 24 botol
+EVAL-068,AQUA 600ML 1 CRT ISI 24,SKU-0042,uom_mismatch,CRT isi 24
+EVAL-069,AQUA 1500ML 1 DUS (12 BOTOL),SKU-0044,uom_mismatch,Dus isi 12
+EVAL-070,LE MINERALE 600ML KARTON 24 PCS,SKU-0047,uom_mismatch,Karton 24
+EVAL-071,POCARI SWEAT 500ML 1 KARTON 24 BTL,SKU-0051,uom_mismatch,Karton 24
+EVAL-072,ULTRA MILK COKLAT 250ML 1 PACK ISI 6,SKU-0064,uom_mismatch,Pack isi 6 vs Pcs/Karton
+EVAL-073,ULTRA MILK FULL CREAM 1L 1 DUS 12 PCS,SKU-0061,uom_mismatch,1L = 1000ml Karton 12
+EVAL-074,BEAR BRAND 189ML 1 KARTON (30 KALENG),SKU-0077,uom_mismatch,Karton 30 kaleng
+EVAL-075,ROMA BISKUIT KELAPA 300G 1 CRT ISI 12,SKU-0088,uom_mismatch,Karton 12
+EVAL-076,BENG-BENG REGULAR 25G 1 BOX ISI 17,SKU-0095,uom_mismatch,Box isi 17 vs Pcs
+EVAL-077,CHITATO SAPI PANGGANG 68G 1 KARTON 30 PCS,SKU-0107,uom_mismatch,Karton 30
+EVAL-078,KAPAL API SPECIAL MIX 24G 1 DUS 120 SACHET,SKU-0129,uom_mismatch,Karton 120 vs Pack 10
+EVAL-079,BIMOLI KLASIK 2L POUCH 1 KARTON ISI 6,SKU-0147,uom_mismatch,Karton 6
+EVAL-080,KECAP BANGO REFILL 520ML 1 DUS ISI 12,SKU-0165,uom_mismatch,Dus 12
+EVAL-081,Samyang Buldak Carbonara 130g,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-082,Lemonilo Mi Instan Goreng Alami 70g,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-083,Indomie Goreng Salted Egg 100g,NO_MATCH,out_of_catalog,Varian tidak ada di master
+EVAL-084,Teh Botol Sosro Tawar 1.5L,NO_MATCH,out_of_catalog,Ukuran 1.5L tidak ada di master
+EVAL-085,Coca Cola Original 1.5L Botol,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-086,Sprite Lemon Lime 390ml,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-087,Ultra Milk Matcha 250ml,NO_MATCH,out_of_catalog,Varian Matcha tidak ada di master
+EVAL-088,Greenfields UHT Full Cream 1L,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-089,Oreo Red Velvet 119.6g,NO_MATCH,out_of_catalog,Varian Red Velvet tidak ada di master
+EVAL-090,SilverQueen Chunky Bar Cashew 95g,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-091,Pringles Original 107g,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-092,Lays Rumput Laut 68g,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-093,Chitato Sapi Panggang 35g Mini,NO_MATCH,out_of_catalog,Ukuran 35g tidak ada di master
+EVAL-094,Torabika Creamy Latte 25g Pack 10,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-095,Filma Minyak Goreng Pouch 2L,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-096,Sania Minyak Goreng 1L,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-097,Bango Kecap Manis Pedas 275ml,NO_MATCH,out_of_catalog,Varian Pedas tidak ada di master
+EVAL-098,Sasa MSG Penyedap Rasa 250g,NO_MATCH,out_of_catalog,Brand tidak ada di master
+EVAL-099,Aqua Galon 19L,NO_MATCH,out_of_catalog,Ukuran 19L Galon tidak ada di master
+EVAL-100,Indomie Goreng Original 85g Pack Isi 10,NO_MATCH,out_of_catalog,Pack Isi 10 tidak ada (hanya Isi 5 / Karton 40)
