@@ -4,7 +4,7 @@ emoji: 📦
 colorFrom: blue
 colorTo: indigo
 sdk: gradio
-sdk_version: 4.44.1
+sdk_version: 6.34.0
 app_file: app.py
 pinned: false
 ---
@@ -34,10 +34,21 @@ copy .env.example .env
 python app.py
 ```
 
+## Hasil Benchmark Aktual (100 Kasus Uji Berlabel)
+| Metode | Exact Match Accuracy | Macro F1 | Recall@5 | OOC Rejection Acc | Avg Latency |
+|---|---:|---:|---:|---:|---:|
+| **Baseline 1: Fuzzy Matching (RapidFuzz)** | 39.00% | 35.27% | 95.00% | 45.00% | 0.0006 s |
+| **Baseline 2: HF Embedding Only (E5-small)** | 76.00% | 80.19% | 100.00% | 0.00% | 0.0167 s |
+| **Proposed: Hybrid Agentic RAG** | **98.00%** | **98.21%** | **100.00%** | **100.00%** | 1.8557 s |
+
 ## Deploy ke Hugging Face Spaces
-1. Buat Space baru di [Hugging Face Spaces](https://huggingface.co/spaces) dengan SDK **Gradio**.
-2. Push seluruh isi repository ini ke Space tersebut.
-3. Masuk ke **Settings → Variables and secrets → New secret**, lalu tambahkan `HF_TOKEN` (dan opsional `GROQ_API_KEY` / `GEMINI_API_KEY`).
+1. Buat Space baru di [Hugging Face Spaces](https://huggingface.co/spaces) dengan SDK **Gradio** (atau hubungkan langsung ke repository GitHub ini).
+2. Pastikan seluruh file proyek (`app.py`, `requirements.txt`, `src/`, `data/`) berada di root Space.
+3. Masuk ke **Settings → Variables and secrets → New secret**, lalu tambahkan minimal salah satu API key LLM:
+   - `HF_TOKEN` (Hugging Face Inference API)
+   - `GEMINI_API_KEY` (Google AI Studio — free tier, model default `gemini-3.5-flash-lite`)
+   - `GROQ_API_KEY` (Groq — opsional)
+4. Space akan otomatis build dan menjalankan `app.py` (3 Tab: Single SKU Trace, Batch CSV Pipeline, dan Benchmark Dashboard).
 
 ## Struktur Proyek
 - `data/`: Master SKU catalog, evaluation set berlabel *ground truth*, dan sampel batch CSV.
